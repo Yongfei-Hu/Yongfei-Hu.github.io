@@ -5,7 +5,7 @@
     <span class="profile-link__arrow" aria-hidden="true">↗</span>
   </a>
   <a class="profile-link profile-link--gitcode" href="https://gitcode.com/yongfei-hu" target="_blank" rel="noopener noreferrer">
-    <span class="profile-link__mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 1.7 21 6.9v10.2L12 22.3 3 17.1V6.9L12 1.7Z"/><path class="profile-link__code" d="m9.3 9.1-2.1 2.9 2.1 2.9m5.4-5.8 2.1 2.9-2.1 2.9"/></svg></span>
+    <span class="profile-link__mark" aria-hidden="true"><img src="static/assets/img/gitcode-mark.ico" alt=""></span>
     <span class="profile-link__copy"><strong>GitCode</strong><small>yongfei-hu</small></span>
     <span class="profile-link__arrow" aria-hidden="true">↗</span>
   </a>
