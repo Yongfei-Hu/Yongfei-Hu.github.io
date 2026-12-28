@@ -104,8 +104,7 @@ section .main-body{
 }
 
 #home .profile-link__mark svg { fill: currentColor; height: 1.3rem; width: 1.3rem; }
-#home .profile-link--gitcode .profile-link__mark svg { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; }
-#home .profile-link--gitcode .profile-link__mark .profile-link__code { stroke-width: 1.8; }
+#home .profile-link__mark img { height: 1.42rem; object-fit: contain; width: 1.42rem; }
 
 #home .profile-link__copy { display: grid; gap: .05rem; line-height: 1.15; }
 #home .profile-link__copy strong { font-size: 1rem; font-weight: 600; letter-spacing: .01em; }
