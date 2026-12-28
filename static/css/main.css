@@ -54,6 +54,76 @@ section .main-body{
     line-height: 2.4rem;
 }
 
+/* Home repository links: intentionally scoped to avoid changing other markdown content. */
+#home .profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin: .15rem 0 1.45rem;
+    max-width: 42rem;
+}
+
+#home .profile-link {
+    --link-accent: #273449;
+    align-items: center;
+    background: rgba(255, 255, 255, .78);
+    border: 1px solid rgba(39, 52, 73, .16);
+    border-radius: .75rem;
+    color: #273449;
+    display: inline-flex;
+    gap: .7rem;
+    min-height: 3.9rem;
+    min-width: 15.5rem;
+    padding: .62rem .8rem .62rem .7rem;
+    text-decoration: none;
+    transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease, background-color .2s ease;
+}
+
+#home .profile-link--gitcode { --link-accent: #c73542; }
+
+#home .profile-link:hover,
+#home .profile-link:focus-visible {
+    background: #fff;
+    border-color: rgba(57, 72, 210, .5);
+    box-shadow: 0 .45rem 1.2rem rgba(57, 72, 210, .12);
+    color: #1e2d58;
+    outline: none;
+    transform: translateY(-2px);
+}
+
+#home .profile-link__mark {
+    align-items: center;
+    background: color-mix(in srgb, var(--link-accent) 9%, white);
+    border-radius: .55rem;
+    color: var(--link-accent);
+    display: inline-flex;
+    flex: 0 0 2.35rem;
+    height: 2.35rem;
+    justify-content: center;
+    width: 2.35rem;
+}
+
+#home .profile-link__mark svg { fill: currentColor; height: 1.3rem; width: 1.3rem; }
+#home .profile-link--gitcode .profile-link__mark svg { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; }
+#home .profile-link--gitcode .profile-link__mark .profile-link__code { stroke-width: 1.8; }
+
+#home .profile-link__copy { display: grid; gap: .05rem; line-height: 1.15; }
+#home .profile-link__copy strong { font-size: 1rem; font-weight: 600; letter-spacing: .01em; }
+#home .profile-link__copy small { color: #697386; font-size: .78rem; font-weight: 400; letter-spacing: .01em; }
+#home .profile-link__arrow { color: #8490a3; font-size: 1.15rem; line-height: 1; margin-left: auto; transition: color .2s ease, transform .2s ease; }
+#home .profile-link:hover .profile-link__arrow,
+#home .profile-link:focus-visible .profile-link__arrow { color: var(--link-accent); transform: translate(2px, -2px); }
+
+@media (max-width: 575.98px) {
+    #home .profile-links { gap: .6rem; }
+    #home .profile-link { flex: 1 1 100%; min-width: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #home .profile-link,
+    #home .profile-link__arrow { transition: none; }
+}
+
 
 .bg-gradient-primary-to-secondary-light {
     background: linear-gradient(45deg, #fcfcfc, #ffffff) !important;
